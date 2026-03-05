@@ -1,0 +1,158 @@
+{
+    "extensionName": {
+        "message": "Life Context AI"
+    },
+    "extensionDesc": {
+        "message": "Zero Cloud, 100% Local Privacy Context Tracking"
+    },
+    "optionsTitle": {
+        "message": "Life Context AI"
+    },
+    "optionsSubtitle": {
+        "message": "Zero-Cloud, Privacy-First Setup"
+    },
+    "byokLabel": {
+        "message": "Gemini API Key (BYOK)"
+    },
+    "byokPlaceholder": {
+        "message": "AIzaSy..."
+    },
+    "byokHelper": {
+        "message": "Your key never leaves this browser. Used purely for local semantic categorization."
+    },
+    "byokHelperLink": {
+        "message": "Need a free API Key?"
+    },
+    "byokError": {
+        "message": "Please enter a valid API key."
+    },
+    "btnNextVault": {
+        "message": "Next: Secure Vault"
+    },
+    "passwordLabel": {
+        "message": "Create Vault Password"
+    },
+    "passwordPlaceholder": {
+        "message": "At least 8 characters"
+    },
+    "confirmPasswordLabel": {
+        "message": "Confirm Password"
+    },
+    "confirmPasswordPlaceholder": {
+        "message": "Match the above"
+    },
+    "passwordError": {
+        "message": "Passwords do not match or are too short."
+    },
+    "btnNextRecovery": {
+        "message": "Next: Recovery Setup"
+    },
+    "recoveryWarning": {
+        "message": "We do not have a 'Forgot Password' button. Your data is strictly local. Losing this Recovery Key means losing your data forever. Please write it down immediately."
+    },
+    "recoveryVerifyLabel": {
+        "message": "Verify Recovery Key"
+    },
+    "recoveryVerifyPlaceholder": {
+        "message": "Paste the exact key here"
+    },
+    "recoveryVerifyError": {
+        "message": "Key mismatch. Please copy exactly."
+    },
+    "btnFinishSetup": {
+        "message": "Initialize Vault & Finish Setup"
+    },
+    "btnEncrypting": {
+        "message": "Encrypting Vault..."
+    },
+    "bootupError": {
+        "message": "Cryptographic failure. Please try again."
+    },
+    "setupCompleteTitle": {
+        "message": "Setup Complete"
+    },
+    "setupCompleteDesc": {
+        "message": "Your local vault is encrypted and tracking is ready."
+    },
+    "btnCloseTab": {
+        "message": "Close Tab"
+    },
+    "modalTitle": {
+        "message": "How to get your Free Gemini API Key"
+    },
+    "modalStep1": {
+        "message": "Go to the official Google AI page:"
+    },
+    "modalStep2": {
+        "message": "Sign in with your normal Google/Gmail account."
+    },
+    "modalStep3": {
+        "message": "Click the blue \"Create API Key\" button."
+    },
+    "modalStep4": {
+        "message": "Copy the long text (starting with 'AIza...') and paste it here!"
+    },
+    "modalClose": {
+        "message": "Close"
+    },
+    "widgetHeader": {
+        "message": "Context AI"
+    },
+    "widgetTitle": {
+        "message": "Context AI"
+    },
+    "pdfTitle": {
+        "message": "Life Context AI - Accountability Report"
+    },
+    "pdfGeneratedAt": {
+        "message": "Generated:"
+    },
+    "pdfSignature": {
+        "message": "SHA-256 Signature:"
+    },
+    "pdfCoreMetrics": {
+        "message": "Core Metrics"
+    },
+    "pdfFocus": {
+        "message": "Focus:"
+    },
+    "pdfDiscipline": {
+        "message": "Discipline:"
+    },
+    "pdfDistraction": {
+        "message": "Distraction:"
+    },
+    "pdfDominantPersona": {
+        "message": "Dominant Persona Activities"
+    },
+    "pdfContextHits": {
+        "message": "context hits"
+    },
+    "pdfRecentEvents": {
+        "message": "Recent Extracted Semantics"
+    },
+    "pdfFooter": {
+        "message": "Zero-Cloud Local AI Tracking | Immutable Export"
+    },
+    "pdfReportFilenamePrefix": {
+        "message": "LifeContext_Report_"
+    },
+    "personaMedical": {
+        "message": "Medical"
+    },
+    "personaProgramming": {
+        "message": "Programming"
+    },
+    "personaArt": {
+        "message": "Art"
+    },
+    "personaEntertainment": {
+        "message": "Entertainment"
+    },
+    "personaOther": {
+        "message": "Other"
+    },
+    "personaGeneral": {
+        "message": "General"
+    }
+}

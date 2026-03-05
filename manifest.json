@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "Life Context AI",
+  "version": "1.0.0",
+  "default_locale": "en",
+  "description": "Life Context AI System Core",
+  "permissions": [
+    "storage",
+    "tabs",
+    "scripting",
+    "declarativeNetRequest",
+    "unlimitedStorage"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_end"
+    }
+  ],
+  "action": {
+    "default_popup": "ui/popup/popup.html",
+    "default_title": "Life Context AI"
+  }
+}

@@ -1,0 +1,185 @@
+<!--
+  Phase 15: UI Layer -> Popup
+  RULE: UI ONLY READS STATE.
+  RULE: UI NEVER CONTAINS BUSINESS LOGIC.
+-->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Life Context AI - Popup</title>
+    <style>
+        body {
+            font-family: system-ui, -apple-system, sans-serif;
+            padding: 15px;
+            margin: 0;
+            width: 250px;
+            background: rgba(15, 23, 42, 0.95);
+            color: #f8fafc;
+        }
+
+        h2 {
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: rgba(255, 255, 255, 0.7);
+            margin: 0 0 15px 0;
+            text-align: center;
+        }
+
+        .score-box {
+            padding: 15px;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            border-radius: 12px;
+        }
+
+        .score-box h3 {
+            margin: 0 0 15px 0;
+            font-size: 16px;
+            color: #fff;
+            text-align: center;
+            padding-bottom: 10px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .metric {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 8px;
+            font-size: 13px;
+            color: rgba(255, 255, 255, 0.8);
+        }
+
+        .metric span:last-child {
+            font-weight: bold;
+            color: #fff;
+        }
+
+        /* Chat UI */
+        .chat-container {
+            margin-top: 15px;
+            height: 200px;
+            background: rgba(0, 0, 0, 0.2);
+            border-radius: 8px;
+            padding: 10px;
+            overflow-y: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .msg {
+            max-width: 85%;
+            padding: 8px 12px;
+            border-radius: 12px;
+            font-size: 13px;
+            line-height: 1.4;
+            animation: fadeIn 0.3s ease;
+        }
+
+        .msg.ai {
+            background: rgba(59, 130, 246, 0.2);
+            color: #bfdbfe;
+            align-self: flex-start;
+            border-bottom-left-radius: 2px;
+            border: 1px solid rgba(59, 130, 246, 0.3);
+        }
+
+        .msg.user {
+            background: rgba(255, 255, 255, 0.1);
+            color: #fff;
+            align-self: flex-end;
+            border-bottom-right-radius: 2px;
+        }
+
+        .msg.reward {
+            background: rgba(245, 158, 11, 0.15);
+            color: #fde68a;
+            align-self: center;
+            text-align: center;
+            border: 1px solid rgba(245, 158, 11, 0.4);
+            font-weight: bold;
+            box-shadow: 0 0 10px rgba(245, 158, 11, 0.2);
+            width: 90%;
+        }
+
+        .chat-input-area {
+            display: flex;
+            gap: 8px;
+            margin-top: 10px;
+        }
+
+        .chat-input {
+            flex: 1;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            border-radius: 20px;
+            padding: 8px 12px;
+            color: #fff;
+            outline: none;
+            font-size: 13px;
+        }
+
+        .chat-btn {
+            background: var(--accent-blue, #3b82f6);
+            border: none;
+            color: #fff;
+            border-radius: 50%;
+            width: 34px;
+            height: 34px;
+            cursor: pointer;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            transition: 0.2s;
+        }
+
+        .chat-btn:hover {
+            background: #2563eb;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(5px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        }
+    </style>
+</head>
+
+<body>
+    <h2>Life Context</h2>
+    <div class="score-box">
+        <h3>LifeScore: <span id="lifeScoreValue">--</span></h3>
+        <div class="metric"><span>Focus:</span> <span id="focusScore">--</span></div>
+        <div class="metric"><span>Discipline:</span> <span id="disciplineScore">--</span></div>
+        <div class="metric"><span>Distraction:</span> <span id="distractionScore">--</span></div>
+    </div>
+
+    <div class="chat-container" id="chatHistory">
+        <div class="msg ai">Hello! I am your Life Context Coach. I am monitoring your goals in the background.</div>
+        <div class="msg reward" id="reward-banner" style="display: none;">🎯 Milestone Reached: +50 Focus Points!</div>
+    </div>
+
+    <div class="chat-input-area">
+        <input type="text" id="userInput" class="chat-input" placeholder="Ask your coach...">
+        <button id="sendBtn" class="chat-btn">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="22" y1="2" x2="11" y2="13"></line>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+            </svg>
+        </button>
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,23 @@
+<!--
+  Phase 15: UI Layer -> Dashboard
+  RULE: UI ONLY READS STATE.
+  RULE: UI NEVER CONTAINS BUSINESS LOGIC.
+-->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Life Context AI - Dashboard</title>
+</head>
+
+<body>
+    <h1>Life Context Dashboard</h1>
+    <p>This page strictly queries <code>indexedDB.js</code> APIs for historical charts and reads current context states
+        via messaging.</p>
+    <div id="historicalChartsPlaceholder">
+        [Chart UI Rendered Here based on /storage/indexedDB.js logs]
+    </div>
+</body>
+
+</html>

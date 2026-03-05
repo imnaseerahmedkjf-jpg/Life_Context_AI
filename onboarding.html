@@ -1,0 +1,24 @@
+<!--
+  Phase 15: UI Layer -> Onboarding
+  RULE: UI ONLY READS STATE.
+  RULE: UI NEVER CONTAINS BUSINESS LOGIC.
+-->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Life Context AI - Setup</title>
+</head>
+
+<body>
+    <h1>Welcome to Life Context AI</h1>
+    <form id="onboardingForm">
+        <label>Master Password: <input type="password" id="masterPwd" required></label>
+        <br><br>
+        <button type="submit">Initialize Crypto Vault</button>
+    </form>
+    <p><i>Note: Submitting this form strictly dispatches to <code>sessionManager.js</code>. No logic here.</i></p>
+</body>
+
+</html>
